@@ -1,0 +1,15 @@
+# 依赖
+node_modules/
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# 电子书源文件（版权原因不入库，需自行准备）
+*.epub
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
